@@ -1,0 +1,6 @@
+{
+  "name": "SuaraKarya — Studio Sulih Suara Kreator",
+  "description": "Studio sulih suara Bahasa Indonesia dengan kontrol intonasi natural ala kreator edukasi TikTok dan Instagram Reels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
