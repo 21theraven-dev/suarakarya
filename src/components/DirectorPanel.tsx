@@ -4,7 +4,7 @@ import {
   type PauseCadence,
   type TtsModel,
   type VoiceName,
-} from "../utils/scriptAnalysis";
+} from "../ utils/scriptAnalysis";
 
 interface DirectorPanelProps {
   voiceName: VoiceName;
