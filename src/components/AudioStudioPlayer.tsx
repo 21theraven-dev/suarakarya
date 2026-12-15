@@ -6,7 +6,7 @@ import {
   type SavedTake,
   type ScriptBeat,
   type VoiceName,
-} from "../utils/scriptAnalysis";
+} from "../ utils/scriptAnalysis";
 
 interface AudioStudioPlayerProps {
   activeTake: SavedTake | null;
