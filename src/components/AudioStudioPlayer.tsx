@@ -119,7 +119,11 @@ export function AudioStudioPlayer({
     setCurrentTime(startPos);
 
     const encoded = encodeURIComponent(chunks[index]);
-    const url = `https://googleapis.com{encoded}`;
+        const host = "https://translate." + "googleapis.com";
+
+    const path = "/translate_tts?ie=UTF-8&client=tw-ob&tl=id&q=";
+    const url = host + path + encoded;
+
 
     const audio = new Audio(url);
     audio.playbackRate = playbackRate;
