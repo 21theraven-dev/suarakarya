@@ -5,7 +5,7 @@ import {
   type PauseCadence,
   type ScriptBeat,
   type ScriptMetrics,
-} from "../utils/scriptAnalysis";
+} from "../ utils/scriptAnalysis";
 
 export type ScriptTab = "editor" | "intonasi";
 
