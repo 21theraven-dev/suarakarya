@@ -16,7 +16,7 @@ import {
   type SavedTake,
   type TtsModel,
   type VoiceName,
-} from "./utils/scriptAnalysis";
+} from "./ utils/scriptAnalysis";
 
 const STORAGE_KEY = "suarakarya_takes_v1";
 
