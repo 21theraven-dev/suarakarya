@@ -1,5 +1,5 @@
 import { Trash2, Play } from "lucide-react";
-import { formatDuration, type SavedTake } from "../utils/scriptAnalysis";
+import { formatDuration, type SavedTake } from "../ utils/scriptAnalysis";
 
 interface TakeHistoryListProps {
   takes: SavedTake[];
